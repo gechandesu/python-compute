@@ -23,6 +23,7 @@ jobs:
 
       - name: Build docs
         run: |
+          apt install python3-dev libvirt-dev
           poetry install --with docs
           make docs
 
