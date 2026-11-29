@@ -35,7 +35,7 @@ log_levels = [lv.lower() for lv in logging.getLevelNamesMapping()]
 class Doc(NamedTuple):
     """Parsed docstring."""
 
-    help: str  # noqa: A003
+    help: str
     desc: str
 
 

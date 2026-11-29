@@ -1,4 +1,4 @@
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 WORKDIR /mnt/build
 RUN apt-get update; \
     env DEBIAN_FRONTEND=noninteractive apt-get install --no-install-recommends -y \

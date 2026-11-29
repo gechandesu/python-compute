@@ -16,6 +16,7 @@ build: clean
 		sed "s/pkgver=.*/pkgver=$$VERSION/" PKGBUILD > $(BUILDDIR)/PKGBUILD
 	cp -v ../../dist/compute-*[.tar.gz] $(BUILDDIR)/
 	cp ../../extra/completion.bash $(BUILDDIR)/
+	cp ../../computed.toml $(BUILDDIR)/
 	$(DOCKER_CMD) run --rm -i -v $$PWD/$(BUILDDIR):/mnt --ulimit "nofile=1024:1048576" \
 		$(DOCKER_IMG) makepkg --nodeps --clean
 	# Remove unwanted files from build dir

@@ -1,6 +1,6 @@
 [tool.poetry]
 name = 'compute'
-version = '0.1.0-dev5'
+version = '0.1.1'
 description = 'Compute instances management library'
 license = 'GPL-3.0-or-later'
 authors = ['ge <ge@nixhacks.net>']
@@ -8,10 +8,10 @@ readme = 'README.md'
 include = ['computed.toml', 'instance.full.yaml']
 
 [tool.poetry.dependencies]
-python = '^3.11'
-libvirt-python = '9.0.0'
-lxml = '^4.9.2'
-pydantic = '1.10.4'
+python = '^3.13'
+libvirt-python = '12.9.0'
+lxml = '^6'
+pydantic = '2.14.4'
 pyyaml = "^6.0.1"
 
 [tool.poetry.scripts]

@@ -88,7 +88,7 @@ class DiskDriverSchema(EntityModel):
     """Virtual disk driver model."""
 
     name: str
-    type: str  # noqa: A003
+    type: str
     cache: DiskCache = DiskCache.WRITETHROUGH
 
 
@@ -103,7 +103,7 @@ class DiskBus(StrEnum):
 class VolumeSchema(EntityModel):
     """Storage volume model."""
 
-    type: VolumeType  # noqa: A003
+    type: VolumeType
     target: str
     driver: DiskDriverSchema
     capacity: VolumeCapacitySchema | None

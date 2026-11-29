@@ -4,7 +4,7 @@ Compute instances management library.
 
 ## Docs
 
-Documantation is available [here](https://nixhacks.net/hstack/compute/master/index.html).
+Documantation is available [here](https://gechandesu.github.io/python-compute/).
 To build actual docs run `make serve-docs`. See [Development](#development) below.
 
 ## Roadmap
@@ -46,7 +46,7 @@ To build actual docs run `make serve-docs`. See [Development](#development) belo
 
 ## Development
 
-Python 3.11+ is required.
+Python 3.13+ is required.
 
 Install [poetry](https://python-poetry.org/), clone this repository and run:
 
