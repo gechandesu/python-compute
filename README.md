@@ -1,6 +1,11 @@
 # Compute
 
-Compute instances management library.
+Compute instances management library and tool.
+
+> [!Note]
+> Initially, this project was intended to be a replacement for Proxmox, but in practice, it’s more like a stripped-down "Vagrant".
+>
+> I stopped actively developing it a few years ago, yet the application remains useful when you need to quickly spin up test virtual machines. Perhaps you’ll find this code useful, too.
 
 ## Docs
 
@@ -66,7 +71,7 @@ make build-deb
 
 ## Installation
 
-See [Installation](https://nixhacks.net/hstack/compute/master/installation.html).
+See [Installation](https://gechandesu.github.io/python-compute/installation.html).
 
 ## Basic usage
 
@@ -76,7 +81,7 @@ To get help run:
 compute --help
 ```
 
-See [CLI docs](https://nixhacks.net/hstack/compute/master/cli/index.html) for more info.
+See [CLI docs](https://gechandesu.github.io/python-compute/cli/index.html) for more info.
 
 Also you can use `compute` as generic Python library. For example:
 
